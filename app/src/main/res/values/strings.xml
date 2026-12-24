@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">hopingmoney</string>
+    <string name="app_subtitle">Unity Ads Production Suite &amp; Live Telemetry</string>
+    <string name="cd_app_logo">hopingmoney app logo</string>
+    <string name="cd_coin_icon">Coin balance icon</string>
+    <string name="cd_gift_icon">Watch rewarded ad icon</string>
+    <string name="cd_tv_icon">Show interstitial ad icon</string>
+    <string name="cd_reload_ads">Reload ads</string>
+    <string name="cd_refresh_location">Refresh network and location</string>
+    <string name="cd_reset_stats">Reset statistics</string>
+    <string name="action_watch_rewarded">Watch Rewarded Ad (+10 Coins)</string>
+    <string name="action_show_interstitial">Show Interstitial Ad</string>
+    <string name="action_loading_ad">Loading ad…</string>
+    <string name="action_reload_ads">Reload Ads</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_reset_stats">Reset Stats</string>
+    <string name="dialog_reset_title">Reset Ad Statistics?</string>
+    <string name="dialog_reset_message">All saved counters including coins earned, clicks, impressions, skips, and load results will be cleared permanently.</string>
+    <string name="dialog_reset_confirm">Reset</string>
+    <string name="dialog_reset_cancel">Cancel</string>
+    <string name="label_coin_balance">Coin Balance</string>
+    <string name="label_coin_badge">+10 / Ad</string>
+    <string name="label_engine_status">Ads Engine Status</string>
+    <string name="label_network_location">Network &amp; Location</string>
+    <string name="label_ad_performance">Ad Performance</string>
+    <string name="label_device_session">Device &amp; Session</string>
+    <string name="label_estimated_earnings">Estimated Earnings</string>
+    <string name="label_estimated_disclaimer">Estimated (check Unity Dashboard for real earnings)</string>
+    <string name="label_raw_sdk_error">Raw SDK Error</string>
+    <string name="label_no_error">No SDK errors reported.</string>
+    <string name="label_live_telemetry">LIVE</string>
+    <string name="label_mode_production">PRODUCTION</string>
+    <string name="label_mode_test">TEST MODE</string>
+    <string name="msg_no_ad_available">No ad available right now, please try again</string>
+    <string name="msg_stats_reset">All ad statistics have been reset.</string>
+</resources>

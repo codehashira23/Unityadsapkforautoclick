@@ -1,0 +1,6 @@
+{
+  "name": "hopingmoney",
+  "description": "Unity Ads production suite with live telemetry, reward coins, DataStore counters, and real-time IP network info.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
