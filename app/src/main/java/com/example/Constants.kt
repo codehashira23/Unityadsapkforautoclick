@@ -2,7 +2,7 @@ package com.example
 
 object Constants {
     const val APP_NAME = "hopingmoney"
-    const val PACKAGE_NAME = "com.divya.unityads"
+    const val PACKAGE_NAME = "com.aizoid.unityadsdemo"
     const val UNITY_GAME_ID = "800556953"
     const val REWARDED_PLACEMENT_ID = "BP_Rewarded_Android"
     const val INTERSTITIAL_PLACEMENT_ID = "BP_Interstitial_Android"
